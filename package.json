@@ -1,0 +1,14 @@
+{
+  "name": "chat-app",
+  "version": "1.0.0",
+  "description": "Real-time chat application with React Native and Node.js",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../mobile && npm install",
+    "server": "cd server && npm run dev",
+    "mobile": "cd mobile && npm start",
+    "server-prod": "cd server && npm start"
+  },
+  "keywords": ["chat", "react-native", "nodejs", "socket.io", "real-time"],
+  "author": "",
+  "license": "MIT"
+}
